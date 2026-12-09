@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab 7 - Personal Portfolio</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome for Social Media Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- 3. Side Navigation -->
+  <nav class="sidenav">
+    <a href="#home">Home</a>
+    <a href="#access">Portal</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">Profile</a>
+    <a href="#skills">Skills</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <!-- Main Content Area -->
+  <main class="main-content">
+
+    <!-- 1. Transparent Image Text -->
+    <section id="home" class="hero-section">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1350&q=80" alt="Workspace" class="hero-bg" />
+      <div class="transparent-overlay">
+        <h1>Creative Front-End Developer</h1>
+        <p>Designing responsive, interactive, and user-centered web experiences.</p>
+      </div>
+    </section>
+
+    <!-- 2. Form on Image -->
+    <section id="access" class="form-bg-section">
+      <form class="login-form" onsubmit="event.preventDefault(); alert('Welcome back!');">
+        <h2>Member Sign In</h2>
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com" required />
+
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter password" required />
+
+        <button type="submit" class="btn">Login</button>
+      </form>
+    </section>
+
+    <!-- 4. Automatic Slideshow -->
+    <section id="gallery" class="section-box">
+      <h2>Featured Projects</h2>
+      <div class="slideshow-container">
+        <div class="slide fade">
+          <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1000&q=80" alt="Project 1" />
+          <div class="caption">Project 1: Modern E-Commerce UI</div>
+        </div>
+        <div class="slide fade">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80" alt="Project 2" />
+          <div class="caption">Project 2: Analytics Dashboard</div>
+        </div>
+        <div class="slide fade">
+          <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1000&q=80" alt="Project 3" />
+          <div class="caption">Project 3: Mobile Travel App</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Profile Card -->
+    <section id="about" class="section-box">
+      <h2>Developer Profile</h2>
+      <div class="profile-card">
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=500&q=80" alt="Alex Morgan" />
+        <h3>Lau Yen Shan</h3>
+        <p class="title">UI/UX Designer &amp; Web Developer</p>
+        <p class="bio">Passionate about crafting clean code, smooth animations, and accessible interfaces.</p>
+        <div class="social-links">
+          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Progress Bar -->
+    <section id="skills" class="section-box">
+      <h2>Skill Proficiency &amp; Course Progress</h2>
+      <div class="skill-item">
+        <span>HTML5 &amp; Semantic Markup (95%)</span>
+        <div class="progress-track">
+          <div class="progress-fill" data-target="95%">0%</div>
+        </div>
+      </div>
+      <div class="skill-item">
+        <span>CSS3 &amp; Responsive Layouts (88%)</span>
+        <div class="progress-track">
+          <div class="progress-fill" data-target="88%">0%</div>
+        </div>
+      </div>
+      <div class="skill-item">
+        <span>JavaScript DOM &amp; Interactivity (80%)</span>
+        <div class="progress-track">
+          <div class="progress-fill" data-target="80%">0%</div>
+        </div>
+      </div>
+      <button id="animateProgressBtn" class="btn">Animate Progress Bars</button>
+    </section>
+
+    <!-- 7. Collapsible Section -->
+    <section id="faq" class="section-box">
+      <h2>Frequently Asked Questions</h2>
+
+      <button class="collapsible">What services do you offer?</button>
+      <div class="collapsible-content">
+        <p>I build responsive websites, interactive front-end components, and custom UI prototypes using HTML, CSS, and JavaScript.</p>
+      </div>
+
+      <button class="collapsible">Are you available for freelance work?</button>
+      <div class="collapsible-content">
+        <p>Yes! Feel free to sign in through the portal above or connect via LinkedIn to discuss project timelines.</p>
+      </div>
+
+      <button class="collapsible">What tools do you use daily?</button>
+      <div class="collapsible-content">
+        <p>VS Code, Git, Figma, and modern browser developer tools for testing and optimization.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
