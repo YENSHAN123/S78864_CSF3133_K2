@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | FutureTech Solutions</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-futuretech sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" class="me-2" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="32" height="32" rx="6" fill="#00d2ff"/>
+                    <path d="M9 10H23V13H13V15H21V18H13V23H9V10Z" fill="#0a192f"/>
+                </svg>
+                Future<span class="brand-accent">Tech</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Header -->
+        <section class="hero-section py-5">
+            <div class="container text-center">
+                <h1 class="fw-bold">Get In Touch</h1>
+                <p class="lead opacity-75 mb-0">Ready to modernize your IT infrastructure? Let's start a conversation.</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row g-5">
+                    <!-- Contact Details -->
+                    <div class="col-lg-5">
+                        <h3 class="fw-bold mb-4">Contact Information</h3>
+                        <p class="text-muted mb-4">Fill out the inquiry form and one of our senior IT consultants will respond within one business day.</p>
+                        
+                        <div class="d-flex align-items-start mb-3">
+                            <i class="bi bi-geo-alt-fill text-info fs-4 me-3"></i>
+                            <div>
+                                <h6 class="fw-bold mb-0">Headquarters</h6>
+                                <p class="text-muted mb-0">Suite 400, Innovation Tower, Tech Park</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-start mb-3">
+                            <i class="bi bi-envelope-fill text-info fs-4 me-3"></i>
+                            <div>
+                                <h6 class="fw-bold mb-0">Email Us</h6>
+                                <p class="text-muted mb-0">consulting@futuretechsolutions.example</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-start">
+                            <i class="bi bi-telephone-fill text-info fs-4 me-3"></i>
+                            <div>
+                                <h6 class="fw-bold mb-0">Call Us</h6>
+                                <p class="text-muted mb-0">+1 (555) 234-5678</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Inquiry Form -->
+                    <div class="col-lg-7">
+                        <div class="card border-0 shadow-sm p-4">
+                            <!-- Success Alert (Hidden by default) -->
+                            <div id="formSuccessAlert" class="alert alert-success d-none" role="alert">
+                                <i class="bi bi-check-circle-fill me-2"></i>
+                                Thank you, <span id="submittedName" class="fw-bold"></span>! Your inquiry has been received. Our team will contact you shortly.
+                            </div>
+
+                            <form id="contactForm" class="needs-validation" novalidate>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="fullName" class="form-label fw-semibold">Full Name *</label>
+                                        <input type="text" class="form-control" id="fullName" placeholder="Jane Doe" required>
+                                        <div class="invalid-feedback">Please enter your full name.</div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="emailAddress" class="form-label fw-semibold">Work Email *</label>
+                                        <input type="email" class="form-control" id="emailAddress" placeholder="jane@company.com" required>
+                                        <div class="invalid-feedback">Please provide a valid email address.</div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="companyName" class="form-label fw-semibold">Company Name</label>
+                                        <input type="text" class="form-control" id="companyName" placeholder="Acme Corp">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="serviceSelect" class="form-label fw-semibold">Service of Interest *</label>
+                                        <select class="form-select" id="serviceSelect" required>
+                                            <option value="" selected disabled>Choose a service...</option>
+                                            <option value="Cloud Architecture">Cloud Architecture &amp; Migration</option>
+                                            <option value="Cybersecurity">Cybersecurity &amp; Compliance</option>
+                                            <option value="IT Strategy">IT Strategy &amp; Digital Transformation</option>
+                                            <option value="Custom Software">Custom Software &amp; API Integration</option>
+                                            <option value="Managed IT">Managed IT Support</option>
+                                        </select>
+                                        <div class="invalid-feedback">Please select a service.</div>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="projectDetails" class="form-label fw-semibold">Project Details *</label>
+                                        <textarea class="form-control" id="projectDetails" rows="4" placeholder="Tell us about your project goals and timeline..." required></textarea>
+                                        <div class="invalid-feedback">Please describe your inquiry.</div>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-futuretech w-100 py-2">Submit Inquiry</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-4 mt-auto">
+        <div class="container text-center">
+            <p class="mb-1">&copy; 2026 FutureTech Solutions. All Rights Reserved.</p>
+            <small>Innovative IT Consulting &amp; Digital Transformation</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
