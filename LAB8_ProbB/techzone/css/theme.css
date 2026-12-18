@@ -1,0 +1,111 @@
+/* Theme variables and Bootstrap 5 overrides */
+:root {
+  --brand-primary: #6d28d9;
+  --brand-dark: #1e1035;
+  --brand-accent: #f59e0b;
+  --brand-surface: #f5f3ff;
+
+  --bs-primary: #6d28d9;
+  --bs-primary-rgb: 109, 40, 217;
+  --bs-body-font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* Base typography */
+body {
+  font-family: var(--bs-body-font-family);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: "Space Grotesk", Georgia, serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Navigation bar and active link state */
+.site-navbar {
+  background-color: var(--brand-primary);
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.site-navbar .nav-link.active {
+  color: var(--brand-accent);
+  font-weight: 600;
+  border-bottom: 2px solid var(--brand-accent);
+}
+
+/* Hero header with cover background */
+.hero-banner {
+  background-image: linear-gradient(125deg, rgba(30, 16, 53, 0.92), rgba(109, 40, 217, 0.85));
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-preview-card {
+  background-color: #191438;
+  border-radius: 0.75rem;
+  min-height: 220px;
+}
+
+/* Product cards and hover lift */
+.product-card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.product-thumb {
+  height: 170px;
+}
+
+.product-thumb--mouse {
+  background: linear-gradient(135deg, #c4b5fd, #6d28d9);
+}
+
+.product-thumb--hub {
+  background: linear-gradient(120deg, #f59e0b, #7c3aed 65%, #1e1035);
+}
+
+.product-thumb--stand {
+  background: linear-gradient(135deg, #93c5fd, #1e1035);
+}
+
+/* Accent CTA button */
+.btn-accent {
+  --bs-btn-bg: var(--brand-accent);
+  --bs-btn-border-color: var(--brand-accent);
+  --bs-btn-color: #1b1626;
+  --bs-btn-hover-bg: #d97706;
+  --bs-btn-hover-border-color: #d97706;
+  font-weight: 600;
+}
+
+/* Footer styling */
+.site-footer {
+  background-color: #212529;
+  color: #ffffff;
+  text-align: center;
+  padding: 28px 16px;
+}
+
+.site-footer a {
+  color: #e9d5ff;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: var(--brand-accent);
+  text-decoration: underline;
+}
