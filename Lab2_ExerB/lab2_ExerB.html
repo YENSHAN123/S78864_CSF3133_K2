@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Course Feedback</title>
+</head>
+
+<body>
+    <!--
+    Error 1 (Line 10): </head> used instead of </header>.
+    Error 2 (Line 16): Rating header used <td> instead of <th>.
+    Error 3 (Line 21-22): Duplicate <tr> opening tag.
+    Error 4 (Line 25-29): Row for Week 2 had an extra cell and colspan="3" caused column overflow.
+    Error 5 (Line 31): Missing </td> after "Semantic HTML".
+    Error 6 (Line 40): <label for="name"> did not match <input id="fullname">.
+    Error 7 (Line 43-45): Radio buttons used different name attributes ("good" and "poor"), allowing multiple selections.
+    Error 8 (Line 47): <label for="labs"> did not match <input id="lab">.
+    Error 9 (Line 49): Misspelled closing tag </from> instead of </form>.
+    Error 10 (Line 52): Missing semicolon in &copy;.
+  -->
+
+    <!-- Header & Navigation -->
+    <header>
+        <h1>CSF3133 Course Feedback</h1>
+    </header>
+    <nav>
+        <a href="#results">Results</a> |
+        <a href="#form">Feedback Form</a> |
+        <a href="#comments">Student Comments</a>
+    </nav>
+
+    <!-- Extended Feedback Summary Table -->
+    <section id="results">
+        <h2>Feedback Summary</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Week</th>
+                    <th>Topic</th>
+                    <th>Rating</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Introduction to HTML</td>
+                    <td>4.5</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Tables and Forms</td>
+                    <td>4.2</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Semantic HTML</td>
+                    <td>4.0</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td rowspan="2">Mini Project</td>
+                    <td>4.6</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>4.8</td>
+                </tr>
+                <tr>
+                    <td colspan="2">Average Rating</td>
+                    <td>4.4</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Extended Feedback Form -->
+    <section id="form">
+        <h2>Give Your Feedback</h2>
+        <form action="submit_feedback.php" method="post">
+            <label for="fullname">Name:</label>
+            <input type="text" id="fullname" name="name" required><br>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required><br>
+
+            <label for="section">Section/Group:</label>
+            <select id="section" name="section">
+                <option value="K1">Section K1</option>
+                <option value="K2">Section K2</option>
+                <option value="K3">Section K3</option>
+            </select><br>
+
+            <fieldset>
+                <legend>Overall rating</legend>
+                <input type="radio" id="good" name="rating" value="good">
+                <label for="good">Good</label>
+                <input type="radio" id="average" name="rating" value="average">
+                <label for="average">Average</label>
+                <input type="radio" id="poor" name="rating" value="poor">
+                <label for="poor">Poor</label>
+            </fieldset>
+
+            <input type="checkbox" id="lab" name="lab" value="yes">
+            <label for="lab">I attended all labs</label><br>
+
+            <fieldset>
+                <legend>Topics I want more practice on</legend>
+                <input type="checkbox" id="topic_tables" name="topics" value="tables">
+                <label for="topic_tables">Tables (colspan/rowspan)</label><br>
+                <input type="checkbox" id="topic_forms" name="topics" value="forms">
+                <label for="topic_forms">HTML Forms &amp; Labels</label><br>
+                <input type="checkbox" id="topic_semantic" name="topics" value="semantic">
+                <label for="topic_semantic">Semantic HTML &amp; Validation</label>
+            </fieldset>
+
+            <input type="submit" value="Submit">
+        </form>
+    </section>
+
+    <!-- Student Comments Section -->
+    <section id="comments">
+        <h2>Student Comments</h2>
+        <article>
+            <h3>Danial Hakim</h3>
+            <p>The live validation walkthrough helped me catch unclosed tags quickly.</p>
+        </article>
+        <article>
+            <h3>Nurul Aisyah</h3>
+            <p>Building the mini project made rowspan and form labels much clearer.</p>
+        </article>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Copyright &copy; 2026 CSF3133</p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>CampusBake Online Order</title>
+</head>
+
+<body>
+    <!-- Header Div -->
+    <div id="header">
+        <h1>CampusBake <span>Freshly Baked on Campus</span></h1>
+    </div>
+
+    <!-- Navigation Div -->
+    <div id="nav">
+        <a href="#content">Order</a> |
+        <a href="#sidebar">Price List</a> |
+        <a href="#footer">Info</a>
+    </div>
+
+    <!-- Main Content Div -->
+    <div id="content">
+        <h2>Pre-Order Form</h2>
+        <p>
+            Place your <strong>same-day</strong> pre-order below. All treats are baked in
+            <em>small batches</em> and you can check our <a href="#sidebar"><span>price list</span></a>
+            before submitting.
+        </p>
+
+        <!-- Order Form Div -->
+        <div id="order-form">
+            <form action="order.php" method="post"
+                oninput="total.value = (Number(cupcakes.value) * 3) + (Number(slices.value) * 5)">
+                <label for="cust_name">Customer Name:</label>
+                <input type="text" id="cust_name" name="cust_name" placeholder="Your full name" required autofocus><br>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="012-3456789" required><br>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="name@student.umt.edu.my" required><br>
+
+                <label for="pickup_date">Pick-up Date:</label>
+                <input type="date" id="pickup_date" name="pickup_date" required><br>
+
+                <label for="pickup_time">Pick-up Time:</label>
+                <input type="time" id="pickup_time" name="pickup_time" required><br>
+
+                <label for="flavour">Flavour:</label>
+                <input type="text" id="flavour" name="flavour" list="flavours" required>
+                <datalist id="flavours">
+                    <option value="Chocolate Fudge">
+                    <option value="Vanilla Bean">
+                    <option value="Red Velvet">
+                    <option value="Matcha">
+                </datalist><br>
+
+                <label for="icing">Icing Colour:</label>
+                <input type="color" id="icing" name="icing" value="#ff99aa"><br>
+
+                <label for="sweetness">Sweetness Level (1-5):</label>
+                <input type="range" id="sweetness" name="sweetness" min="1" max="5" step="1" value="3"><br>
+
+                <label for="cupcakes">Cupcakes (RM 3.00 each):</label>
+                <input type="number" id="cupcakes" name="cupcakes" min="0" value="0"><br>
+
+                <label for="slices">Cake Slices (RM 5.00 each):</label>
+                <input type="number" id="slices" name="slices" min="0" value="0"><br>
+
+                <p>
+                    Total Price (RM):
+                    <output name="total" for="cupcakes slices">0</output>
+                </p>
+
+                <input type="submit" value="Place Order">
+            </form>
+        </div>
+    </div>
+
+    <!-- Sidebar Div -->
+    <div id="sidebar">
+        <h2>Price List</h2>
+        <ul>
+            <li>CampusBake&reg; Cupcake &mdash; RM 3.00</li>
+            <li>CampusBake&reg; Cake Slice &mdash; RM 5.00</li>
+        </ul>
+        <p>Orders &gt; 10 pieces get a free drink.</p>
+    </div>
+
+    <!-- Footer Div -->
+    <div id="footer">
+        <p>CampusBake&reg;&nbsp;|&nbsp;&copy; 2026 Student Bakery</p>
+    </div>
+
+    <!--
+    Testing Observations:
+    1. Clicking Submit with all fields empty triggers browser HTML5 validation on the required fields (Customer Name, Phone, E-mail, Date, Time, Flavour).
+    2. Entering "myemail" in the e-mail field and submitting blocks submission and shows a browser validation error because it lacks a valid e-mail format (e.g., "@").
+  -->
+</body>
+
+</html>
