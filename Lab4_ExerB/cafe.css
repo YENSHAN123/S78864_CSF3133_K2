@@ -1,0 +1,37 @@
+/* Navigation bar styles moved to external stylesheet */
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #3e2723;
+}
+
+li {
+    display: inline-block;
+}
+
+a {
+    display: block;
+    padding: 12px 16px;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+/* Link states in LVHA order */
+a:link {
+    color: #ffe0b2;
+}
+
+a:visited {
+    color: #d7ccc8;
+}
+
+a:hover {
+    background-color: #6d4c41;
+    color: #ffffff;
+}
+
+a:active {
+    background-color: #a1887f;
+    color: #ffffff;
+}

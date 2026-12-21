@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Bookstore</title>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="shop.css">
+    <style>
+        /* Internal CSS for centering the main heading */
+        h1 {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Error 1 (shop.html, Line 6): Invalid link relation "stylesheets" -> "stylesheet". -->
+    <!-- Error 2 (shop.html, Line 10): <style> placed inside <body> instead of <head>. -->
+    <!-- Error 3 (shop.html, Line 18): Inline style used "=" instead of ":" in color=#1B4F72. -->
+    <!-- Error 4 (shop.html, Line 20): Table id="product" did not match CSS #products. -->
+    <!-- Error 5 (shop.css, Line 2): Misspelled font name 'Robotto' -> 'Roboto'. -->
+    <!-- Error 6 (shop.css, Line 4): Invalid background-repeat "no repeat" -> "no-repeat". -->
+    <!-- Error 7 (shop.css, Line 5): Misspelled "bacground-position" -> "background-position". -->
+    <!-- Error 8 (shop.css, Lines 11-13): background-color: #333 placed outside ul rule. -->
+    <!-- Error 9 (shop.css, Line 18): display: inline on li a -> display: block. -->
+    <!-- Error 10 (shop.css, Line 23): Invalid selector li:a:hover -> li a:hover. -->
+    <!-- Error 11 (shop.css, Lines 23-25): background-color: #111 placed outside hover rule. -->
+    <!-- Error 12 (shop.css, Line 26): Invalid border-collapse "collapsed" -> "collapse". -->
+    <!-- Error 13 (shop.css, Lines 30-33): padding: 8px placed outside table cell rule. -->
+    <!-- Error 14 (shop.css, Lines 34-36): nth-child(2) & rule placement -> nth-child(even) inside rule. -->
+    <!-- Error 15 (shop.css, Line 37): Invalid pseudo-class :hovered -> :hover. -->
+    <!-- Error 16 (shop.css, Lines 44-45): Missing semicolon after background-color: #f1f1f1. -->
+
+    <header class="store-header">
+        <h1>Campus Bookstore</h1>
+        <p>Textbooks, stationery and supplies for UMT students</p>
+    </header>
+
+    <nav aria-label="Bookstore Navigation">
+        <ul>
+            <li><a class="active" href="#home">Home</a></li>
+            <li><a href="#books">Books</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main id="home">
+        <p>Textbooks, stationery and more for every student.</p>
+
+        <section id="books">
+            <table id="products">
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Category</th>
+                        <th class="price">Price (RM)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Web Design Basics</td>
+                        <td>Textbook</td>
+                        <td class="price">45.00</td>
+                    </tr>
+                    <tr>
+                        <td>A4 Notebook</td>
+                        <td>Stationery</td>
+                        <td class="price">6.50</td>
+                    </tr>
+                    <tr>
+                        <td>USB Drive 32GB</td>
+                        <td>Gadget</td>
+                        <td class="price">25.00</td>
+                    </tr>
+                    <tr>
+                        <td>Highlighter Set</td>
+                        <td>Stationery</td>
+                        <td class="price">9.90</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <p>&copy; 2026 Campus Bookstore</p>
+    </footer>
+</body>
+
+</html>
