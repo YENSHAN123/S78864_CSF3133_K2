@@ -1,0 +1,137 @@
+/* Base and smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #1f2937;
+}
+
+/* Fixed side navigation */
+.sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 180px;
+  height: 100%;
+  background-color: #14532d;
+  padding-top: 24px;
+}
+
+.sidenav a {
+  display: block;
+  padding: 12px 18px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.sidenav a:hover {
+  background-color: #166534;
+}
+
+/* Main content offset so sidenav does not overlap */
+.main-content {
+  margin-left: 180px;
+  padding: 0 24px 40px;
+}
+
+/* Banner and transparent overlay */
+.banner {
+  position: relative;
+}
+
+.banner img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  padding: 12px 24px;
+  background-color: rgba(0, 0, 0, 0.55);
+  margin: 0;
+  border-radius: 4px;
+}
+
+/* Slideshow */
+.slide {
+  display: none;
+}
+
+.slide img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Progress bar */
+.progress-container {
+  background: #e5e7eb;
+  height: 26px;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.progress-bar {
+  background: #16a34a;
+  color: #fff;
+  height: 100%;
+  width: 0;
+  line-height: 26px;
+  text-align: center;
+  font-weight: bold;
+  transition: width 0.25s ease;
+}
+
+button {
+  padding: 9px 14px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+/* Collapsible FAQ */
+.collapsible {
+  width: 100%;
+  text-align: left;
+  background-color: #e2e8f0;
+  border: none;
+  padding: 12px 16px;
+  margin-top: 8px;
+  font-size: 16px;
+}
+
+.collapsible:hover {
+  background-color: #cbd5e1;
+}
+
+.content {
+  display: none;
+  padding: 10px 16px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+@media (max-width: 768px) {
+  .sidenav {
+    position: static;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 0;
+  }
+
+  .main-content {
+    margin-left: 0;
+  }
+}

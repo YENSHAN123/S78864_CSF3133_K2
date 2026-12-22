@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit Club</title>
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+  <!-- Fixed side navigation -->
+  <nav class="sidenav" aria-label="Club navigation">
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <main class="main-content">
+    <!-- Banner with semi-transparent overlay -->
+    <header class="hero">
+      <img src="gym-group.jpg" alt="KampusFit group training">
+      <div class="hero-overlay">
+        <h1>KampusFit Club</h1>
+        <p>Stronger together on campus, every week.</p>
+      </div>
+    </header>
+
+    <!-- About section -->
+    <section id="about" class="section">
+      <h2>About KampusFit</h2>
+      <p>
+        KampusFit brings students together for HIIT, strength circuits, running clubs,
+        and mobility sessions tailored to all fitness levels.
+      </p>
+    </section>
+
+    <!-- Coach profile card -->
+    <section id="coach" class="section">
+      <h2>Meet the Coach</h2>
+      <article class="profile-card">
+        <img src="coach.jpg" alt="Coach Amirul Hakim" class="avatar">
+        <h3>Coach Amirul Hakim</h3>
+        <p class="role">Head Strength &amp; Conditioning Coach</p>
+        <p>Certified campus fitness mentor with 7 years of group training experience.</p>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <button type="button" class="contact-btn" onclick="contactCoach()">Contact</button>
+      </article>
+    </section>
+
+    <!-- Sign-up form over background image -->
+    <section id="join" class="section">
+      <h2>Join KampusFit</h2>
+
+      <div class="progress-wrapper">
+        <div class="progress-track">
+          <div id="formProgressBar" class="progress-fill">0%</div>
+        </div>
+        <p id="progressStatus"></p>
+      </div>
+
+      <div class="form-banner">
+        <form id="membershipForm" class="overlay-form" onsubmit="submitMembership(event)">
+          <label for="memberName">Name</label>
+          <input type="text" id="memberName" class="track-field" required>
+
+          <label for="memberEmail">Email</label>
+          <input type="email" id="memberEmail" class="track-field" required>
+
+          <label for="memberPhone">Phone Number</label>
+          <input type="tel" id="memberPhone" class="track-field" required>
+
+          <label for="activity">Preferred Activity</label>
+          <select id="activity" class="track-field" required>
+            <option value="">-- Select an activity --</option>
+            <option value="hiit">HIIT &amp; Conditioning</option>
+            <option value="strength">Strength Training</option>
+            <option value="running">Campus Run Club</option>
+            <option value="yoga">Mobility &amp; Yoga</option>
+          </select>
+
+          <button type="submit" class="submit-btn">Submit Membership</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>

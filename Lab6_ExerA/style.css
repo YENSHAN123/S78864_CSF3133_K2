@@ -1,0 +1,108 @@
+/* Base page styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f6f8;
+  color: #222;
+}
+
+header {
+  background-color: #164e63;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+.card {
+  max-width: 820px;
+  margin: 16px auto;
+  background: #fff;
+  padding: 18px 22px;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+/* Buttons and hover effects */
+button {
+  padding: 10px 16px;
+  background-color: #0284c7;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+button:hover {
+  background-color: #0369a1;
+}
+
+input[type="text"] {
+  padding: 9px 12px;
+  margin: 0 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+}
+
+/* Arena and images */
+.arena {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 36px;
+  margin-top: 20px;
+}
+
+.player-box {
+  text-align: center;
+}
+
+.arena img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 6px;
+  background: #f8fafc;
+}
+
+.vs {
+  font-size: 24px;
+  font-weight: bold;
+  color: #475569;
+}
+
+#result {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* History table */
+table#history {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 14px;
+}
+
+table#history th,
+table#history td {
+  border: 1px solid #cbd5e1;
+  padding: 10px;
+  text-align: center;
+}
+
+table#history th {
+  background-color: #164e63;
+  color: #fff;
+}
+
+.actions {
+  margin-top: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 16px;
+  color: #475569;
+}
